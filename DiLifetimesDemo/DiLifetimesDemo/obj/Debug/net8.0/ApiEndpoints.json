@@ -1,0 +1,32 @@
+[
+  {
+    "ContainingType": "DiLifetimesDemo.Controllers.DiagnosticsController",
+    "Method": "GetLifetimes",
+    "RelativePath": "api/Diagnostics/lifetimes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DiLifetimesDemo.Controllers.ScopesController",
+    "Method": "CompareScopes",
+    "RelativePath": "api/Scopes/compare",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DiLifetimesDemo.Controllers.SingletonsController",
+    "Method": "GetSafeScoped",
+    "RelativePath": "api/Singletons/safe-scoped",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

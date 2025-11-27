@@ -1,0 +1,46 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "DiLifetimesDemo",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Diagnostics/lifetimes": {
+      "get": {
+        "tags": [
+          "Diagnostics"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Scopes/compare": {
+      "get": {
+        "tags": [
+          "Scopes"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Singletons/safe-scoped": {
+      "get": {
+        "tags": [
+          "Singletons"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}
